@@ -7,11 +7,9 @@ Funcionalidade: Depósito de teste
 
   Contexto:
     Dado que acesso a plataforma
+    E faço login com o meu usuário do arquivo .env
 
   Cenário: Depósito com sucesso
-    Quando faço login com o meu usuário do arquivo .env
-    E acesso o Banco QA
-    E acesso o campo 'Adicionar Saldo'
-    E digito o saldo de "100,00"
-    E clico em 'Adicionar saldo'
+    Quando acesso o Banco QA
+    E faço um depósito de "100,00"
     Então vejo a mensagem "Saldo adicionado com sucesso."

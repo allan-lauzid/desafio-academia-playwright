@@ -6,10 +6,10 @@ Funcionalidade: Depósito de teste pela API
   Para praticar a automação de testes de API
 
   Contexto:
-    Dado que cadastrei um email e senha na API aatravés do arquivo .env
-    
+    Dado que fiz login pela API com o meu usuário do arquivo .env
+
   Cenário: Depósito com sucesso pela API
-    Quando envio um depósito de "100" pela API
-    E a API mostra na tela o status '201'
-    E a resposta contém a mensagem "Saldo adicionado com sucesso."
-    Então o saldo da conta aumenta "100" do seu valor original
+    Quando envio um depósito de 100 pela API
+    Então a API responde com o status 201
+    E a resposta traz a mensagem "Saldo adicionado com sucesso."
+    E o saldo da conta aumentou 100
