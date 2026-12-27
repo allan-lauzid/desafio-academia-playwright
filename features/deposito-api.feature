@@ -8,7 +8,7 @@ Funcionalidade: Depósito de teste pela API
   Contexto:
     Dado que fiz login pela API com o meu usuário do arquivo .env
     
-  Cenário: Depósito com sucesso pela API
+  Cenário: Depósito feito com sucesso pela API
     Quando envio um depósito de 100 pela API
     Então a API responde com o status 201
     E a resposta traz a mensagem "Saldo adicionado com sucesso."

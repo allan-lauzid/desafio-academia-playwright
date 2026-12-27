@@ -9,7 +9,7 @@ Funcionalidade: Depósito de teste
     Dado que acesso a plataforma
     E faço login com o meu usuário do arquivo .env
 
-  Cenário: Depósito com sucesso
+  Cenário: Depósito feito com sucesso
     Quando acesso o Banco QA
     E faço um depósito de "100,00"
     Então vejo a mensagem "Saldo adicionado com sucesso."
