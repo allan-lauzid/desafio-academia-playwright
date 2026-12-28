@@ -1,6 +1,7 @@
 import { Given, When, Then } from '../support/bdd.js';
 import { UsuariosApi } from '../api/UsuariosApi.js';
 import { ContaApi } from '../api/ContaApi.js';
+import { expect } from '@playwright/test';
 
 Given('que fiz login pela API com o meu usuário do arquivo .env', async ({ request, ctx }) => {
   const usuariosApi = new UsuariosApi(request);
@@ -15,3 +16,6 @@ When('envio um depósito de {int} pela API', async ({ request, ctx }, valor) => 
   ctx.corpo = await ctx.resposta.json();
 });
 
+Then('aparece a mensagem {string}', async ({ ctx }, valor) => {
+  await expect(ctx.corpo.message).toBe(valor);
+});

@@ -11,4 +11,4 @@ Funcionalidade: Depósito de teste pela API
   Cenário: Depósito feito com sucesso pela API
     Quando envio um depósito de 100 pela API
     Então a API responde com o status 201
-    E a resposta traz a mensagem "Saldo adicionado com sucesso."
+    E aparece a mensagem "Saldo adicionado com sucesso."

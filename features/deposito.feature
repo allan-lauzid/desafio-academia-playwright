@@ -12,4 +12,4 @@ Funcionalidade: Depósito de teste
   Cenário: Depósito feito com sucesso
     Quando acesso o Banco QA
     E faço um depósito de "100,00"
-    Então vejo a mensagem "Saldo adicionado com sucesso."
+    Então o sistema mostra a mensagem "Saldo adicionado com sucesso."
